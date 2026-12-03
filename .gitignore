@@ -1,0 +1,18 @@
+# Build artifacts
+organizer
+organizer.exe
+
+# Undo operation log
+.operation_log
+
+# C++ build artifacts
+*.o
+*.obj
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
